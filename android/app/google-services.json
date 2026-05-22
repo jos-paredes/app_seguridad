@@ -1,0 +1,54 @@
+{
+  "project_info": {
+    "project_number": "408535958047",
+    "project_id": "app-seguridad-7e1a5",
+    "storage_bucket": "app-seguridad-7e1a5.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:408535958047:android:1161a7189b66ba52f5cb2a",
+        "android_client_info": {
+          "package_name": "com.example.app_seguridad"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "408535958047-kl4a6lirn3a9rj5s76e7758rdagaujai.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.app_seguridad",
+            "certificate_hash": "3655bdded30e1d1ae2b3a1bed70b5a95ae42d289"
+          }
+        },
+        {
+          "client_id": "408535958047-6kfpurvav5jmq6en4t1c9vun9kp0jts7.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDHufL03dgBF_4Vx0ptUiyc-53u3RGRneE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "408535958047-6kfpurvav5jmq6en4t1c9vun9kp0jts7.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "408535958047-ds8plhd2ej0jkjpf5f3ojod5hg7trsut.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.appSeguridad"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
